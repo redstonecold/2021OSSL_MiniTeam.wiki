@@ -4,7 +4,7 @@ Welcome to the 2021OSSL_MiniTeam wiki!
 
 __1.Mini Project 주제__
 : 팀 모임 출석 명단
-<br>
+<p>
 __2. Mini Project가 가지고 있는 대략적인 기능 설명__<p>
 
 text 파일 형태 :
@@ -25,7 +25,7 @@ Delete : 해당 line 삭제
 추가 파일 관련 함수 : 파일 저장 함수, 파일 불러오기 함수
 
 추가 helper function : selectMenu(), selectDataNo()
-<br>
+<p>
 __3. 팀소개 및 팀원이 맡은 역할__
 팀소개 : 2021 OSSL 2분반 20조 미니프로젝트 팀입니다!
 
