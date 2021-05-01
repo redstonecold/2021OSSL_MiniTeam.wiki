@@ -2,10 +2,11 @@ Welcome to the 2021OSSL_MiniTeam wiki!
 
 # 2021OSSL_MiniTeam
 
-__1.Mini Project 주제__
+**1.Mini Project 주제**
 : 팀 모임 출석 명단
 <p>
-__2. Mini Project가 가지고 있는 대략적인 기능 설명__<p>
+**2. Mini Project가 가지고 있는 대략적인 기능 설명**
+<p>
 
 text 파일 형태 :
 날짜 학생명 출석여부
@@ -26,7 +27,7 @@ Delete : 해당 line 삭제
 
 추가 helper function : selectMenu(), selectDataNo()
 <p>
-__3. 팀소개 및 팀원이 맡은 역할__
+**3. 팀소개 및 팀원이 맡은 역할**
 팀소개 : 2021 OSSL 2분반 20조 미니프로젝트 팀입니다!
 
 팀원<p>
