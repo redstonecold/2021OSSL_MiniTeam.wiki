@@ -8,4 +8,4 @@
 
 **2.** 협업    
 + [개발 일지](https://github.com/redstonecold/2021OSSL_MiniTeam/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)   
-+ [프로젝트 참여자](https://github.com/redstonecold/2021OSSL_MiniTeam/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)   
++ [프로젝트 참여자](https://github.com/redstonecold/2021OSSL_MiniTeam/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90-(%EB%8B%B4%EB%8B%B9-%ED%95%A8%EC%88%98))   
